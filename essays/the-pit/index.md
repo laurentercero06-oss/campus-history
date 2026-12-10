@@ -32,7 +32,7 @@ After finding such little information in the archives, I had to turn to the inte
 {% include images/figure.html
   class="img-center"
   width="100%"
-  caption="Replace this caption. Say why the image matters, not just what it shows, then cite where you found it: [Center for Southwest Research](https://econtent.unm.edu/), collection and box number."
+  caption="This image is important because it shows The Pit during an earlier period when it was still referred to as University Arena. It gives a look at what the arena originally looked like and shows how large crowds were already gathering there to support the Lobos."
   image-path="pitpic.jpeg"
 %}
 
@@ -43,7 +43,7 @@ One thing that really stood out to me during this research process was the diffe
 {% include images/figure.html
   class="img-center"
   width="100%"
-  caption="Replace this caption. Say why the image matters, not just what it shows, then cite where you found it: [Center for Southwest Research](https://econtent.unm.edu/), collection and box number."
+  caption="This image shows another view of the arena filled with fans, highlighting the strong support that UNM basketball has received over the years. Comparing the two images helps show how The Pit has remained an important place for the university and its basketball community."
   image-path="Pitpictwo.jpeg"
 %}
 
