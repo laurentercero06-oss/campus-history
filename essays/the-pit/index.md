@@ -48,6 +48,13 @@ Conclusion
 
 Overall, researching The Pit taught me that history is not always easy to find, even when studying something that is still an important part of the university. The first game on December 1, 1966, gave me a way to begin understanding the arena's history, but the amount of limited archival resources meant I had to look beyond The Center for Southwest Research. This experience showed me that historians have to work with the sources that they can find while also recognizing what that source may be leaving out. The Pits History will always still be worth studying, even if finding that history takes more work than expected. 
 
+{% include images/figure.html
+  class="img-center"
+  width="100%"
+  caption="Replace this caption. Say why the image matters, not just what it shows, then cite where you found it: [Center for Southwest Research](https://econtent.unm.edu/), collection and box number."
+  image-path="pitpictwo.jpeg"
+%}
+
 
 Sources
 
