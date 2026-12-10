@@ -47,6 +47,10 @@ Comparing my research with the AI essay showed me that there is a difference bet
 Conclusion
 
 Overall, researching The Pit taught me that history is not always easy to find, even when studying something that is still an important part of the university. The first game on December 1, 1966, gave me a way to begin understanding the arena's history, but the amount of limited archival resources meant I had to look beyond The Center for Southwest Research. This experience showed me that historians have to work with the sources that they can find while also recognizing what that source may be leaving out. The Pits History will always still be worth studying, even if finding that history takes more work than expected. 
+
+
+Sources
+
 University of New Mexico Athletics. “Lobos Host Abilene Christian in 40th Anniversary of The Pit.” New Mexico Lobos, 7 Nov. 2006, https://golobos.com/news/2006/11/07/209064903.
 
 
