@@ -40,6 +40,13 @@ What the Archives Left Out
 
 One thing that really stood out to me during this research process was the difference in amounts of research that I was able to find. The archives had little to none, while my online resources had so much more in every aspect. The Center for Southwest Research is a place where people can go study all sorts of historic materials, but I was barely able to find anything about a building that has been such an important and iconic part of UNM for decades. This does not mean there are no historical records of The Pit that still exist, but it does show how difficult it can be to have to find them. I had to search through online sources to be able to find this information in order to understand the significance of the first game played. This also made me really think about the ways we preserve history, and what happens when important events or things are not easy to find within collections. The Pit has been a major part of the university's identity, but the lack of available records made it so much harder to be able to understand its history through primary sources. 
 
+{% include images/figure.html
+  class="img-center"
+  width="100%"
+  caption="Replace this caption. Say why the image matters, not just what it shows, then cite where you found it: [Center for Southwest Research](https://econtent.unm.edu/), collection and box number."
+  image-path="Pitpictwo.jpeg"
+%}
+
 AI Comparrison
 
 Comparing my research with the AI essay showed me that there is a difference between having information directly, and having to go out to find the information on a historical place or event. The AI essay helped to give me a basic understanding of The Pits timeline, but never really explained how the arena came to be such an important building to UNM. However, it did not provide much detail about the first game, or explain what it was like for the people who were there. My own research later on helped me to be able to discover so much more information about the game, Including the attendance and individual player performances. Furthermore it also made me realize that the information available online does not always give the full picture. The AI essay was useful as a starting point, but it did not replace the process of looking for historical sources and comparing information. 
@@ -73,12 +80,8 @@ Use specific evidence from the archive. Name dates, people, places, decisions, c
      image-path is just the filename: upload your images into this essay's folder,
      next to index.md. -->
 
-{% include images/figure.html
-  class="img-center"
-  width="100%"
-  caption="Replace this caption. Say why the image matters, not just what it shows, then cite where you found it: [Center for Southwest Research](https://econtent.unm.edu/), collection and box number."
-  image-path="sample-archive-photo.jpg"
-%}
+
+
 
 Every image needs a caption, including this one. A caption should explain what the reader should notice and where the image came from. Captions accept Markdown, so use `[source](https://example.com/)` to link to a digital collection whenever the image has an online home.
 
