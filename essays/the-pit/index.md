@@ -52,7 +52,7 @@ Overall, researching The Pit taught me that history is not always easy to find, 
   class="img-center"
   width="100%"
   caption="Replace this caption. Say why the image matters, not just what it shows, then cite where you found it: [Center for Southwest Research](https://econtent.unm.edu/), collection and box number."
-  image-path="pitpictwo.jpeg"
+  image-path="Pitpictwo.jpeg"
 %}
 
 
