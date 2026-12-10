@@ -61,3 +61,4 @@ Sources
 
 University of New Mexico Athletics. “Lobos Host Abilene Christian in 40th Anniversary of The Pit.” New Mexico Lobos, 7 Nov. 2006, https://golobos.com/news/2006/11/07/209064903.
 
+Images were found on google. 
